@@ -68,6 +68,18 @@ class TestUnknown(LinkCheckTest):
         ]
         self.direct(url, resultlines)
 
+    def test_nano(self):
+        url = "nano:nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3"
+        nurl = self.norm(url)
+        resultlines = [
+            "url %s" % url,
+            "cache key %s" % nurl,
+            "real url %s" % nurl,
+            "info Nano URL ignored.",
+            "valid",
+        ]
+        self.direct(url, resultlines)
+
     def test_feed(self):
         url = "feed:https://example.com/entries.atom"
         nurl = "feed:https%3A/example.com/entries.atom"
