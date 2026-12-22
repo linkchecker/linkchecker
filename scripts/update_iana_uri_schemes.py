@@ -19,6 +19,7 @@ iana_uri_schemes_other = {
     "litecoin": "Litecoin payment",
     "ltclightning": "Litecoin Lightning invoice",
     "ms-windows-store": "Microsoft Store",
+    "nano": "Nano payment",
     "slack": "Slack Technologies client",
     "tg": "Telegram",
     "whatsapp": "WhatsApp",
